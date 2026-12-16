@@ -2,34 +2,37 @@
 
 A full-stack MERN application that connects blood donors with recipients. Users can register, become donors, search for nearby donors, send blood requests, and manage donation requests through a secure authentication system.
 
-## 🚀 Live Demo
 
-- **Frontend:** https://blooddonarfinder.netlify.app
-- **Backend:** https://blood-donor-finder-30tm.onrender.com
-- **GitHub:** https://github.com/Thejaswini2005/blood-donor-finder
+## 🔗 GitHub Repository
+
+- **GitHub:** https://github.com/addybansal/blood-donor-finder
 
 ---
 
 ## 📌 Features
 
 ### Authentication
+
 - User Registration
 - User Login & Logout
 - JWT Authentication
 - Secure Cookies
 
 ### Donor Management
+
 - Become a Donor
 - Edit Donor Profile
 - View Profile
 
 ### Find Donors
+
 - Search by Blood Group
 - Search by City
 - Search by State
 - View Donor Details
 
 ### Blood Requests
+
 - Send Blood Request
 - View My Requests
 - View Donor Requests
@@ -38,12 +41,14 @@ A full-stack MERN application that connects blood donors with recipients. Users 
 - Mark Donation as Completed
 
 ### Dashboard
+
 - Blood Group
 - My Requests
 - My City
 - Last Donation Date
 
 ### UI
+
 - Responsive Design
 - Toast Notifications
 - Modern Dashboard
@@ -54,6 +59,7 @@ A full-stack MERN application that connects blood donors with recipients. Users 
 ## 🛠 Tech Stack
 
 ### Frontend
+
 - React.js
 - Vite
 - Axios
@@ -63,6 +69,7 @@ A full-stack MERN application that connects blood donors with recipients. Users 
 - CSS3
 
 ### Backend
+
 - Node.js
 - Express.js
 - JWT
@@ -71,12 +78,9 @@ A full-stack MERN application that connects blood donors with recipients. Users 
 - CORS
 
 ### Database
+
 - MongoDB Atlas
 - Mongoose
-
-### Deployment
-- Frontend: Netlify
-- Backend: Render
 
 ---
 
@@ -114,7 +118,7 @@ blood-donor-finder/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/Thejaswini2005/blood-donor-finder.git
+git clone https://github.com/addybansal/blood-donor-finder.git
 ```
 
 ### Backend
@@ -159,31 +163,31 @@ VITE_API_URL=http://localhost:5000/api
 
 ### Authentication
 
-| Method | Endpoint |
-|---------|----------|
-| POST | /api/auth/register |
-| POST | /api/auth/login |
-| POST | /api/auth/logout |
+| Method | Endpoint           |
+| ------ | ------------------ |
+| POST   | /api/auth/register |
+| POST   | /api/auth/login    |
+| POST   | /api/auth/logout   |
 
 ### Donor
 
-| Method | Endpoint |
-|---------|----------|
-| POST | /api/donor |
-| GET | /api/donor |
-| GET | /api/donor/my-profile |
-| PUT | /api/donor/update |
-| DELETE | /api/donor/delete |
+| Method | Endpoint              |
+| ------ | --------------------- |
+| POST   | /api/donor            |
+| GET    | /api/donor            |
+| GET    | /api/donor/my-profile |
+| PUT    | /api/donor/update     |
+| DELETE | /api/donor/delete     |
 
 ### Blood Requests
 
-| Method | Endpoint |
-|---------|----------|
-| POST | /api/request |
-| GET | /api/request/my |
-| GET | /api/request/donor |
-| PUT | /api/request/:id/status |
-| DELETE | /api/request/:id |
+| Method | Endpoint                |
+| ------ | ----------------------- |
+| POST   | /api/request            |
+| GET    | /api/request/my         |
+| GET    | /api/request/donor      |
+| PUT    | /api/request/:id/status |
+| DELETE | /api/request/:id        |
 
 ---
 
@@ -214,13 +218,11 @@ Accept / Reject
 Completed Donation
 ```
 
-
-
 ## 👩‍💻 Author
 
-**Thejaswini Gangavaram**
+**Adarsh Kumar**
 
-- GitHub: https://github.com/Thejaswini2005
+- GitHub: https://github.com/addybansal
 
 ---
 

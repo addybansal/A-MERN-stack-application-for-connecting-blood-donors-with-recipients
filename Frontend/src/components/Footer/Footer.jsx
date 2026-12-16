@@ -13,7 +13,6 @@ function Footer() {
   return (
     <footer className="footer">
       <div className="footer-container">
-
         {/* Brand */}
         <div className="footer-section">
           <h2 className="footer-logo">
@@ -21,16 +20,24 @@ function Footer() {
           </h2>
 
           <p>
-            Connecting blood donors and recipients through technology.
-            Together, we can save lives by making blood donation faster,
-            easier, and more accessible.
+            Connecting blood donors and recipients through technology. Together,
+            we can save lives by making blood donation faster, easier, and more
+            accessible.
           </p>
 
           <div className="social-icons">
-            <a href="#"><FaFacebookF /></a>
-            <a href="#"><FaInstagram /></a>
-            <a href="#"><FaLinkedinIn /></a>
-            <a href="#"><FaTwitter /></a>
+            <a href="#">
+              <FaFacebookF />
+            </a>
+            <a href="#">
+              <FaInstagram />
+            </a>
+            <a href="#">
+              <FaLinkedinIn />
+            </a>
+            <a href="#">
+              <FaTwitter />
+            </a>
           </div>
         </div>
 
@@ -39,10 +46,18 @@ function Footer() {
           <h3>Quick Links</h3>
 
           <ul>
-            <li><a href="/">Home</a></li>
-            <li><a href="/find-donors">Find Donors</a></li>
-            <li><a href="/become-donor">Become Donor</a></li>
-            <li><a href="/request-blood">Request Blood</a></li>
+            <li>
+              <a href="/">Home</a>
+            </li>
+            <li>
+              <a href="/find-donors">Find Donors</a>
+            </li>
+            <li>
+              <a href="/become-donor">Become Donor</a>
+            </li>
+            <li>
+              <a href="/request-blood">Request Blood</a>
+            </li>
           </ul>
         </div>
 
@@ -52,7 +67,7 @@ function Footer() {
 
           <div className="contact-item">
             <FaMapMarkerAlt />
-            <span>Raipur, Chhattisgarh, India</span>
+            <span>Noida, Uttar Pradesh, India</span>
           </div>
 
           <div className="contact-item">
@@ -62,10 +77,9 @@ function Footer() {
 
           <div className="contact-item">
             <FaPhoneAlt />
-            <span>+91 98765 43210</span>
+            <span>+91 8178193569</span>
           </div>
         </div>
-
       </div>
 
       <div className="footer-bottom">
